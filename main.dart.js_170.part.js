@@ -1,9 +1,13 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
-$__dart_deferred_initializers__.current=function(a,b,c,$){var A={
-a1e(d,e){var y=e==null,x=y?null:e.ax,w=d.cy
-if(x!=null&&w!=null)return w===x
-y=y?null:e.a
-return d.b===y}}
-A=a.updateHolder(c[99],A)
-var z=a.updateTypes([])};
-(a=>{a["LwE2z+VOl3q2+GrXGheyXvWPj8w="]=a.current})($__dart_deferred_initializers__);
+$__dart_deferred_initializers__.current=function(a,b,c,$){var A,B,C={
+c38(d,e){var x=e.m(0,$.fe(),y.a)
+if(x.b!=null||x.c)return!0
+A.K(d,"Add a customer before adding items to the bill",null)
+return!1}},D
+A=c[0]
+B=c[2]
+C=a.updateHolder(c[55],C)
+D=c[183]
+var z=a.updateTypes([])
+var y={a:A.H("lZ")};(function constants(){D.yx=new A.cO("cart",14,B.J,null)})()};
+(a=>{a["YwZkjbJ+2GxteKJakQRfUzwhdiI="]=a.current})($__dart_deferred_initializers__);
