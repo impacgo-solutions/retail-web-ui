@@ -1,494 +1,468 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
-$__dart_deferred_initializers__.current=function(a,b,c,$){var J,A,B,E,C={
-cln(d){return new C.yf(null)},
-yf:function yf(d){this.a=d},
-XN:function XN(d,e,f,g,h,i,j,k){var _=this
-_.w=$
-_.x=d
-_.ay=_.ax=_.at=_.as=_.Q=_.z=_.y=$
-_.CW=_.ch=!1
-_.cx=null
-_.cy=e
-_.db=f
-_.dx=g
-_.dy=h
-_.fr=i
-_.fx=j
-_.fy=k
-_.id=_.go=!1
+$__dart_deferred_initializers__.current=function(a,b,c,$){var J,A,B,F,I,C={
+cqR(d){return new C.xP(null)},
+xP:function xP(d){this.a=d},
+WF:function WF(d,e,f,g){var _=this
+_.z=_.y=_.x=_.w=null
+_.as=_.Q=!1
+_.at=!0
+_.ax=null
+_.ay=!1
+_.ch=d
+_.CW=e
+_.cx=f
+_.cy=g
 _.d=$
 _.c=_.a=null},
-bsW:function bsW(d,e){this.a=d
+bep:function bep(d){this.a=d},
+bee:function bee(d){this.a=d},
+bef:function bef(d,e,f,g){var _=this
+_.a=d
+_.b=e
+_.c=f
+_.d=g},
+beg:function beg(d,e){this.a=d
 this.b=e},
-bsV:function bsV(d){this.a=d},
-bsM:function bsM(d){this.a=d},
-bsN:function bsN(d){this.a=d},
-bsK:function bsK(d){this.a=d},
-bsL:function bsL(d){this.a=d},
-bsI:function bsI(d){this.a=d},
-bsJ:function bsJ(d){this.a=d},
-bsR:function bsR(d){this.a=d},
-bsT:function bsT(){},
-bsS:function bsS(d){this.a=d},
-bsQ:function bsQ(d){this.a=d},
-bsU:function bsU(d,e){this.a=d
+bei:function bei(d){this.a=d},
+bej:function bej(d,e){this.a=d
 this.b=e},
-bsO:function bsO(d){this.a=d},
-bsP:function bsP(d,e){this.a=d
-this.b=e}},F,D,G,H
+bek:function bek(d){this.a=d},
+beo:function beo(d){this.a=d},
+ben:function ben(d,e){this.a=d
+this.b=e},
+bem:function bem(d,e){this.a=d
+this.b=e},
+bel:function bel(d){this.a=d},
+bed:function bed(d){this.a=d},
+bec:function bec(d){this.a=d},
+beh:function beh(d){this.a=d},
+be6:function be6(d){this.a=d},
+be5:function be5(d){this.a=d},
+be7:function be7(d){this.a=d},
+be8:function be8(d){this.a=d},
+be9:function be9(d){this.a=d},
+be4:function be4(d,e){this.a=d
+this.b=e},
+bea:function bea(d){this.a=d},
+beb:function beb(d){this.a=d},
+be3:function be3(d){this.a=d},
+aAL:function aAL(){}},D,G,H,E,K
 J=c[1]
 A=c[0]
 B=c[2]
-E=c[98]
-C=a.updateHolder(c[41],C)
-F=c[230]
-D=c[162]
-G=c[116]
-H=c[108]
-C.yf.prototype={
-V(){var w=$.ap()
-return new C.XN(new A.d4(null,w),new A.a4(B.ad,w),new A.a4(B.ad,w),new A.a4(B.ad,w),new A.a4(B.ad,w),new A.a4(B.ad,w),new A.a4(B.ad,w),new A.a4(B.ad,w))}}
-C.XN.prototype={
-ak(){var w,v,u,t,s=this
-s.av()
-w=s.gO()
-v=w.m(0,$.oa(),x.w)
-u=$.ap()
-s.w!==$&&A.bx()
-s.w=new A.a4(new A.aD(v.b,B.a3,B.a1),u)
-s.y!==$&&A.bx()
-s.y=new A.a4(new A.aD(v.c,B.a3,B.a1),u)
-s.z!==$&&A.bx()
-s.z=new A.a4(new A.aD(v.d,B.a3,B.a1),u)
-s.Q!==$&&A.bx()
-s.Q=new A.a4(new A.aD(v.e,B.a3,B.a1),u)
-s.as!==$&&A.bx()
-s.as=new A.a4(new A.aD(v.f,B.a3,B.a1),u)
-s.at!==$&&A.bx()
-s.at=new A.a4(new A.aD(v.r,B.a3,B.a1),u)
-s.ax!==$&&A.bx()
-s.ax=new A.a4(new A.aD(v.w,B.a3,B.a1),u)
-s.ay!==$&&A.bx()
-s.ay=new A.a4(new A.aD(v.x,B.a3,B.a1),u)
-w=w.m(0,$.ah(),x.l)
-t=w==null?null:w.Q
-if(t==null)t=""
-if(t.length!==0)s.id=!0
-$.az.rx$.push(new C.bsW(s,t))},
-a8e(d){var w=this
-w.cx=d.gaj(d)
-w.cy.sb2(0,d.gu0())
-w.db.sb2(0,d.gBu())
-w.dx.sb2(0,d.gem(d))
-w.dy.sb2(0,d.gaw(d))
-w.fr.sb2(0,d.gve())
-w.fx.sb2(0,d.gq7())
-w.fy.sb2(0,d.gvd(d))},
-n(){var w,v=this,u=v.w
-u===$&&A.b()
-w=u.a_$=$.ap()
-u.Y$=0
-u=v.y
-u===$&&A.b()
-u.a_$=w
-u.Y$=0
-u=v.z
-u===$&&A.b()
-u.a_$=w
-u.Y$=0
-u=v.Q
-u===$&&A.b()
-u.a_$=w
-u.Y$=0
-u=v.as
-u===$&&A.b()
-u.a_$=w
-u.Y$=0
-u=v.at
-u===$&&A.b()
-u.a_$=w
-u.Y$=0
-u=v.ax
-u===$&&A.b()
-u.a_$=w
-u.Y$=0
-u=v.ay
-u===$&&A.b()
-u.a_$=w
-u.Y$=0
-u=v.cy
-u.a_$=w
-u.Y$=0
-u=v.db
-u.a_$=w
-u.Y$=0
-u=v.dx
-u.a_$=w
-u.Y$=0
-u=v.dy
-u.a_$=w
-u.Y$=0
-u=v.fr
-u.a_$=w
-u.Y$=0
-u=v.fx
-u.a_$=w
-u.Y$=0
-u=v.fy
-u.a_$=w
-u.Y$=0
-v.aC()},
-Hc(){var w=0,v=A.u(x.v),u,t=2,s=[],r=[],q=this,p,o,n,m,l,k,j,i,h,g,f,e,d,a0,a1
-var $async$Hc=A.p(function(a2,a3){if(a2===1){s.push(a3)
-w=t}for(;;)switch(w){case 0:f=q.gO()
-e=f.m(0,$.ah(),x.l)
-d=e==null?null:e.Q
-a0=d==null?"":d
-if(J.Y(a0)===0){f=q.c
-f.toString
-A.J(f,y.a,null)
-w=1
-break}e=q.w
-e===$&&A.b()
-if(B.h.G(e.a.a).length===0){q.x.sv(0,"Business name is required.")
-w=1
-break}q.t(new C.bsM(q))
-t=4
-e=B.h.G(e.a.a)
-n=q.y
-n===$&&A.b()
-n=B.h.G(n.a.a)
-m=q.z
-m===$&&A.b()
-m=B.h.G(m.a.a)
-l=q.Q
-l===$&&A.b()
-l=B.h.G(l.a.a)
-k=q.as
-k===$&&A.b()
-k=B.h.G(k.a.a)
-j=q.at
-j===$&&A.b()
-j=B.h.G(j.a.a)
-i=q.ax
-i===$&&A.b()
-i=B.h.G(i.a.a)
-h=q.ay
-h===$&&A.b()
-w=7
-return A.h(B.rQ.No(l,k,j,m,n,e,B.h.G(h.a.a),i,a0),$async$Hc)
-case 7:p=a3
-f.m(0,$.oa().gK(),x.r).saw(0,p)
-f=q.c
-if(f==null){r=[1]
-w=5
-break}A.J(f,"Business profile saved \u2014 the receipt now uses these details.",null)
-r.push(6)
-w=5
+F=c[171]
+I=c[168]
+C=a.updateHolder(c[30],C)
+D=c[187]
+G=c[153]
+H=c[143]
+E=c[152]
+K=c[144]
+C.xP.prototype={
+V(){var x=$.ar()
+return new C.WF(new A.a3(B.aj,x),new A.a3(B.aj,x),new A.a3(B.aj,x),new A.a3(B.aj,x))}}
+C.WF.prototype={
+gqM(){var x=this.gN().n(0,$.ad(),y.l)
+x=x==null?null:x.as
+return x==null?"":x},
+ag(){this.au()
+$.aw.rx$.push(new C.bep(this))},
+p(){var x=this,w=x.ch,v=w.Z$=$.ar()
+w.X$=0
+w=x.CW
+w.Z$=v
+w.X$=0
+w=x.cx
+w.Z$=v
+w.X$=0
+w=x.cy
+w.Z$=v
+w.X$=0
+x.aB()},
+p9(){var x=0,w=A.t(y.v),v,u=2,t=[],s=this,r,q,p,o,n,m,l
+var $async$p9=A.o(function(d,e){if(d===1){t.push(e)
+x=u}for(;;)switch(x){case 0:if(s.gqM().length===0){s.t(new C.bee(s))
+x=1
+break}u=4
+s.a.toString
+x=7
+return A.h(B.S.bA(0,"/finance/connection",s.gqM()),$async$p9)
+case 7:r=e
+s.a.toString
+x=8
+return A.h(B.S.bA(0,"/finance/accounts",s.gqM()),$async$p9)
+case 8:q=e
+s.a.toString
+x=9
+return A.h(B.S.bA(0,"/finance/postings",s.gqM()),$async$p9)
+case 9:p=e
+if(s.c==null){x=1
+break}s.t(new C.bef(s,r,q,p))
+u=2
+x=6
 break
-case 4:t=3
-a1=s.pop()
-f=A.R(a1)
-if(f instanceof A.aB){o=f
-f=q.c
-if(f==null){r=[1]
-w=5
-break}A.J(f,o.a,null)}else throw a1
-r.push(6)
-w=5
+case 4:u=3
+l=t.pop()
+m=A.Q(l)
+if(m instanceof A.at){o=m
+if(s.c!=null)s.t(new C.beg(s,o))}else throw l
+x=6
 break
-case 3:r=[2]
-case 5:t=2
-if(q.c!=null)q.t(new C.bsN(q))
-w=r.pop()
+case 3:x=2
 break
-case 6:case 1:return A.r(u,v)
-case 2:return A.q(s.at(-1),v)}})
-return A.t($async$Hc,v)},
-Hd(){var w=0,v=A.u(x.v),u,t=2,s=[],r=[],q=this,p,o,n,m,l,k,j,i,h,g,f,e
-var $async$Hd=A.p(function(d,a0){if(d===1){s.push(a0)
-w=t}for(;;)switch(w){case 0:f=q.cx
-if(f==null){w=1
-break}n=q.gO()
-m=n.m(0,$.ah(),x.l)
-l=m==null?null:m.Q
-p=l==null?"":l
-if(J.Y(p)===0){n=q.c
-n.toString
-A.J(n,y.a,null)
-w=1
-break}q.t(new C.bsK(q))
-t=4
-n=n.m(0,$.cF().gK(),x.x)
-m=B.h.G(q.cy.a.a)
-k=B.h.G(q.db.a.a)
-j=B.h.G(q.dx.a.a)
-i=B.h.G(q.dy.a.a)
-h=B.h.G(q.fr.a.a)
-w=7
-return A.h(n.N7(m,k,j,B.h.G(q.fx.a.a),B.h.G(q.fy.a.a),h,f,i,p),$async$Hd)
-case 7:n=q.c
-if(n==null){r=[1]
-w=5
-break}A.J(n,"Store's bill details saved.",null)
-r.push(6)
-w=5
+case 6:case 1:return A.q(v,w)
+case 2:return A.p(t.at(-1),w)}})
+return A.r($async$p9,w)},
+a5A(d){var x,w=this,v=A.B(y.w,y.b)
+v.k(0,"finance_url",B.f.C(w.ch.a.a))
+x=B.f.C(w.CW.a.a)
+if(x.length!==0)v.k(0,"finance_tenant",x)
+x=B.f.C(w.cx.a.a)
+if(x.length!==0)v.k(0,"api_key",x)
+x=B.f.C(w.cy.a.a)
+if(x.length!==0)v.k(0,"post_from",x)
+return v},
+u3(d){return this.aNo(d)},
+aNo(d){var x=0,w=A.t(y.v),v=1,u=[],t=[],s=this,r,q,p,o
+var $async$u3=A.o(function(e,f){if(e===1){u.push(f)
+x=v}for(;;)switch(x){case 0:s.t(new C.bei(s))
+v=3
+x=6
+return A.h(d.$0(),$async$u3)
+case 6:t.push(5)
+x=4
 break
-case 4:t=3
-e=s.pop()
-n=A.R(e)
-if(n instanceof A.aB){o=n
-n=q.c
-if(n==null){r=[1]
-w=5
-break}A.J(n,o.a,null)}else throw e
-r.push(6)
-w=5
+case 3:v=2
+o=u.pop()
+p=A.Q(o)
+if(p instanceof A.at){r=p
+if(s.c!=null)s.t(new C.bej(s,r))}else throw o
+t.push(5)
+x=4
 break
-case 3:r=[2]
-case 5:t=2
-if(q.c!=null)q.t(new C.bsL(q))
-w=r.pop()
+case 2:t=[1]
+case 4:v=1
+if(s.c!=null)s.t(new C.bek(s))
+x=t.pop()
 break
-case 6:case 1:return A.r(u,v)
-case 2:return A.q(s.at(-1),v)}})
-return A.t($async$Hd,v)},
-AQ(){var w=0,v=A.u(x.v),u,t=2,s=[],r=[],q=this,p,o,n,m,l,k,j,i,h,g
-var $async$AQ=A.p(function(d,e){if(d===1){s.push(e)
-w=t}for(;;)switch(w){case 0:k=q.gO()
-j=k.m(0,$.ah(),x.l)
-i=j==null?null:j.Q
-h=i==null?"":i
-if(J.Y(h)===0){k=q.c
-k.toString
-A.J(k,y.a,null)
-w=1
-break}w=3
-return A.h($.a3u.bk().agF(B.B8,!0),$async$AQ)
-case 3:m=e
-p=m==null?null:J.wf(m.a)
-j=p
-if((j==null?null:j.c)==null){w=1
-break}q.t(new C.bsI(q))
-t=5
-j=p.c
-j.toString
-w=8
-return A.h(B.rQ.Nu(j,p.b,h),$async$AQ)
-case 8:o=e
-k.m(0,$.oa().gK(),x.r).saw(0,o)
-k=q.c
-if(k==null){r=[1]
-w=6
-break}A.J(k,"Logo updated \u2014 it now appears on the receipt.",null)
-r.push(7)
-w=6
-break
-case 5:t=4
-g=s.pop()
-k=A.R(g)
-if(k instanceof A.aB){n=k
-k=q.c
-if(k==null){r=[1]
-w=6
-break}A.J(k,n.a,null)}else throw g
-r.push(7)
-w=6
-break
-case 4:r=[2]
-case 6:t=2
-if(q.c!=null)q.t(new C.bsJ(q))
-w=r.pop()
-break
-case 7:case 1:return A.r(u,v)
-case 2:return A.q(s.at(-1),v)}})
-return A.t($async$AQ,v)},
-H(a0){var w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g=this,f=null,e="Address line 1",d="Address line 2"
-if(g.id)return B.eM
-w=g.gO()
-v=w.U($.oa(),x.w)
-u=w.U($.cF(),x.i)
-w=J.cf(u)
-t=A.cO(w.cz(u,new C.bsR(g)))
-s=A.e("Logo",f,f,f,f,f,A.k($.d?B.v:B.t,f,f,f,12,B.H),f,f)
-r=$.d
-q=r?B.au:B.ax
-p=A.aW(r?B.W:B.Y,B.K,1)
-o=A.as(8)
-n=v.y
-m=n.length!==0
-if(m)r=A.Od($.Lk()+n,f,f,B.fc,f,f)
-else{n=A.eE(A.bC("upload",r?B.G:B.F,20),f,f)
-r=n}o=A.S(f,r,B.bY,f,f,new A.Z(q,f,p,o,f,f,B.E),f,64,f,f,f,f,f,64)
-r=g.CW
-if(r)q="Uploading\u2026"
-else q=m?"Change logo":"Upload logo"
-p=x.u
-q=A.V(A.a([o,B.d8,A.O(f,!1,f,f,f,f,f,q,r?f:g.gaHh(),B.ao,B.ae)],p),B.B,B.o,B.u)
-r=A.e("JPG or PNG \u2014 compressed automatically, saved right away.",f,f,f,f,f,A.k($.d?B.G:B.F,f,f,f,13,B.n).aA(11.5),f,f)
-o=g.w
-o===$&&A.b()
-o=A.at(o,!0,g.x,f,f,f,f,f,"Business name",!1,f,1,!1,f,f)
-n=g.y
-n===$&&A.b()
-n=A.at(n,!0,f,f,f,f,f,f,"Legal name (optional)",!1,f,1,!1,f,f)
-m=g.z
-m===$&&A.b()
-m=A.at(m,!0,f,f,f,f,f,f,"GSTIN",!1,f,1,!1,f,f)
-l=g.Q
-l===$&&A.b()
-l=A.at(l,!0,f,f,f,f,f,f,e,!1,f,1,!1,f,f)
-k=g.as
-k===$&&A.b()
-k=A.at(k,!0,f,f,f,f,f,f,d,!1,f,1,!1,f,f)
-j=g.at
-j===$&&A.b()
-j=A.aC(A.at(j,!0,f,f,f,f,f,f,"City",!1,f,1,!1,f,f),1)
-i=g.ax
-i===$&&A.b()
-i=A.aC(A.at(i,!0,f,f,f,f,f,f,"State",!1,f,1,!1,f,f),1)
-h=g.ay
-h===$&&A.b()
-h=A.V(A.a([j,B.d8,i,B.d8,A.aC(A.at(h,!0,f,f,f,f,f,f,"Pincode",!1,f,1,!1,f,f),1)],p),B.B,B.o,B.u)
-j=g.ch
-i=j?"Saving\u2026":"Save changes"
-s=A.a([F.Vv,E.h3(A.I(A.a([s,B.aJ,q,B.bI,r,D.cl,o,B.aw,n,B.aw,m,B.aw,l,B.aw,k,B.aw,h,D.cl,A.O(f,!1,f,f,f,B.be,f,i,j?f:g.gaJm(),B.C,B.a8)],p),B.A,f,B.o,B.L),!0)],p)
-if(w.gbx(u)){r=A.e("Per-store bill details",f,f,f,f,f,A.k($.d?B.v:B.t,f,f,f,12,B.H),f,f)
-q=A.e("Overrides the business profile above for one store's own bills \u2014 its own address, GSTIN and phone.",f,f,f,f,f,A.k($.d?B.G:B.F,f,f,f,13,B.n).aA(11.5),f,f)
-o=t==null?f:t.gaj(t)
-if(o==null)o=J.a09(w.gL(u))
-n=x.y
-n=H.cG(!0,new C.bsS(u),w.d4(u,new C.bsT(),n).aF(0),"Store",new C.bsU(g,u),o,n)
-o=A.at(g.cy,!0,f,f,f,f,f,f,e,!1,f,1,!1,f,f)
-w=A.at(g.db,!0,f,f,f,f,f,f,d,!1,f,1,!1,f,f)
-m=A.V(A.a([A.aC(A.at(g.dx,!0,f,f,f,f,f,f,"City",!1,f,1,!1,f,f),1),B.d8,A.aC(A.at(g.dy,!0,f,f,f,f,f,f,"State",!1,f,1,!1,f,f),1),B.d8,A.aC(A.at(g.fr,!0,f,f,f,f,f,f,"Pincode",!1,f,1,!1,f,f),1)],p),B.B,B.o,B.u)
-l=A.V(A.a([A.aC(A.at(g.fx,!0,f,f,f,f,f,f,"GSTIN",!1,f,1,!1,f,f),1),B.d8,A.aC(A.at(g.fy,!0,f,f,f,f,f,f,"Phone",!1,f,1,!1,f,f),1)],p),B.B,B.o,B.u)
-k=g.go
-j=k?"Saving\u2026":"Save store bill details"
-B.e.A(s,A.a([B.dO,E.h3(A.I(A.a([r,B.bI,q,B.aT,n,B.aw,o,B.aw,w,B.aw,m,B.aw,l,D.cl,A.O(f,!1,f,f,f,B.be,f,j,k?f:g.gaJp(),B.C,B.a8)],p),B.A,f,B.o,B.L),!0)],p))}return A.I(s,B.A,f,B.o,B.u)}}
-var z=a.updateTypes(["an<~>()"])
-C.bsW.prototype={
-$1(d){return this.ajg(d)},
-ajg(d){var w=0,v=A.u(x.v),u,t=2,s=[],r=[],q=this,p,o,n,m,l,k,j,i,h,g,f
-var $async$$1=A.p(function(e,a0){if(e===1){s.push(a0)
-w=t}for(;;)switch(w){case 0:g=q.b
-if(g.length===0){w=1
-break}t=4
-m=q.a
-l=m.gO()
-k=$.oa()
-j=l.m(0,k.gK(),x.r).bf(g)
-i=$.cF()
-w=7
-return A.h(A.eF(A.a([j,l.m(0,i.gK(),x.x).bf(g)],x.p),x.v),$async$$1)
-case 7:if(m.c==null){r=[1]
-w=5
-break}p=l.m(0,k,x.w)
-g=m.w
-g===$&&A.b()
-g.sb2(0,p.b)
-g=m.y
-g===$&&A.b()
-g.sb2(0,p.c)
-g=m.z
-g===$&&A.b()
-g.sb2(0,p.d)
-g=m.Q
-g===$&&A.b()
-g.sb2(0,p.e)
-g=m.as
-g===$&&A.b()
-g.sb2(0,p.f)
-g=m.at
-g===$&&A.b()
-g.sb2(0,p.r)
-g=m.ax
-g===$&&A.b()
-g.sb2(0,p.w)
-g=m.ay
-g===$&&A.b()
-g.sb2(0,p.x)
-o=l.m(0,i,x.i)
-if(J.fF(o))m.a8e(J.fE(o))
-r.push(6)
-w=5
-break
-case 4:t=3
-f=s.pop()
-g=A.R(f)
-if(g instanceof A.aB){n=g
-g=q.a.c
-if(g==null){r=[1]
-w=5
-break}A.J(g,n.a,null)}else throw f
-r.push(6)
-w=5
-break
-case 3:r=[2]
-case 5:t=2
-g=q.a
-if(g.c!=null)g.t(new C.bsV(g))
-w=r.pop()
-break
-case 6:case 1:return A.r(u,v)
-case 2:return A.q(s.at(-1),v)}})
-return A.t($async$$1,v)},
-$S:28}
-C.bsV.prototype={
-$0(){return this.a.id=!1},
-$S:0}
-C.bsM.prototype={
-$0(){return this.a.ch=!0},
-$S:0}
-C.bsN.prototype={
-$0(){return this.a.ch=!1},
-$S:0}
-C.bsK.prototype={
-$0(){return this.a.go=!0},
-$S:0}
-C.bsL.prototype={
-$0(){return this.a.go=!1},
-$S:0}
-C.bsI.prototype={
-$0(){return this.a.CW=!0},
-$S:0}
-C.bsJ.prototype={
-$0(){return this.a.CW=!1},
-$S:0}
-C.bsR.prototype={
-$1(d){return d.gaj(d)===this.a.cx},
-$S:15}
-C.bsT.prototype={
-$1(d){return d.gaj(d)},
-$S:16}
-C.bsS.prototype={
-$1(d){var w=A.cO(J.b9(this.a,new C.bsQ(d)))
-return w==null?d:w.gb5(w)+" \xb7 "+w.gcq(w)},
-$S:6}
-C.bsQ.prototype={
-$1(d){return d.gaj(d)===this.a},
-$S:15}
-C.bsU.prototype={
-$1(d){var w,v=A.cO(J.b9(this.b,new C.bsO(d)))
-if(v==null)return
-w=this.a
-w.t(new C.bsP(w,v))},
+case 5:return A.q(null,w)
+case 1:return A.p(u.at(-1),w)}})
+return A.r($async$u3,w)},
+aQ5(){return this.u3(new C.beo(this))},
+S9(d){return this.u3(new C.bem(this,d))},
+aAC(){return this.S9(null)},
+azu(){return this.u3(new C.bed(this))},
+aLs(){return this.u3(new C.beh(this))},
+aAB(d){var x=null
+return new A.X(F.fd,A.e(d,x,x,x,x,x,A.k($.d?B.D:B.C,x,x,x,13,B.n).c2(12,B.F),x,x),x)},
+H3(d,e,f){var x,w,v=null
+if(f)x=$.d?G.bT:G.bY
+else if(e)x=$.d?B.dq:B.dA
+else x=$.d?B.c9:B.ci
+w=A.as(8)
+return A.S(v,A.e(d,v,v,v,v,v,A.k(v,v,1.45,v,14,B.n).az(12.5),v,v),B.y,v,v,new A.Z(x,v,v,w,v,v,B.H),v,v,v,I.eH,B.bv,v,v,1/0)},
+a5z(d,e){return this.H3(d,e,!1)},
+aAA(d,e){return this.H3(d,!1,e)},
+a5y(d){return this.H3(d,!1,!1)},
+AW(d,e){var x=null
+return new A.X(B.fe,A.Y(A.a([A.aL(A.e(d,x,x,x,x,x,A.k($.d?B.D:B.C,x,x,x,13,B.n).az(12.5),x,x),x,170),A.aB(A.e(e,x,x,x,x,x,A.k(x,x,1.45,x,14,B.n).c2(13,B.F),x,x),1)],y.u),B.B,B.o,B.v),x)},
+H(d){var x=this,w=x.w,v=y.u,u=A.a([D.X7],v),t=x.z
+if(t!=null)u.push(x.a5z(t,!0))
+if(w!=null){v=A.a([x.ayh(w),B.aP],v)
+t=x.x
+if(t!=null)v.push(x.auU(t))
+v.push(B.aP)
+t=x.y
+if(t!=null)v.push(x.aLt(t))
+B.e.u(u,v)}return A.H(u,B.ae,null,B.o,B.v)},
+ayh(a1){var x,w,v,u,t,s,r,q,p,o,n,m=this,l="enabled",k=null,j="encryption_ready",i="Finance address",h="key_hint",g="finance_tenant",f="default_tenant",e="Test connection",d=J.V(a1),a0=J.m(d.h(a1,"configured"),!0)
+if(a0)x=J.m(d.h(a1,l),!0)?"Connected":"Switched off"
+else x="Not connected"
+if(a0)w=J.m(d.h(a1,l),!0)?E.bG:E.c3
+else w=E.cU
+v=y.u
+u=A.Y(A.a([A.aB(A.e("Connection",k,k,k,k,k,A.k(k,k,1.45,k,14,B.n).c2(15,B.a5),k,k),1),new H.bk(x,w,k)],v),B.E,B.o,B.v)
+u=A.a([u,B.b_,A.e("Finance keeps this company's books. After each day ends, Retail posts one journal per store: tenders against Sales and Output GST, returns, and cash short/over. Create the Retail connector key in Finance under Administration > API Keys, signed in to this same company.",k,k,k,k,k,A.k($.d?B.D:B.C,k,k,k,13,B.n).az(12.5),k,k),B.aB],v)
+if(J.m(d.h(a1,j),!1)){t=d.h(a1,"encryption_problem")
+u.push(m.a5z("The key cannot be stored yet: "+A.j(t==null?"no encryption key on the Retail server":t)+".",!0))}if(!a0)u.push(m.a5y("Not connected: nothing is sent to Finance for this company."))
+if(!m.Q&&a0){t=d.h(a1,"finance_url")
+t=m.AW(i,A.j(t==null?"\u2014":t))
+s=d.h(a1,"finance_company")
+s=m.AW("Company in Finance",A.j(s==null?"\u2014":s))
+r=d.h(a1,h)
+r=m.AW("Connector key","\u2022\u2022\u2022\u2022 "+A.j(r==null?"":r))
+q=d.h(a1,g)
+p=m.AW("Tenant",A.j(J.f0(q==null?"":q).length===0?A.j(d.h(a1,f))+" (this company's)":d.h(a1,g)))
+o=d.h(a1,"post_from")
+q=m.AW("Post sales from",A.j(o==null?"\u2014":o))
+o=m.as
+n=A.L(k,!1,k,k,k,k,k,"Edit",o?k:new C.be6(m),B.am,B.aa)
+n=A.a([n,A.L(k,!1,k,k,k,k,D.V2,e,o?k:m.gac1(),B.am,B.aa)],v)
+if(J.m(d.h(a1,l),!0))n.push(A.L(k,!1,k,k,k,k,k,"Switch off",m.as?k:new C.be7(m),B.am,B.ak))
+else n.push(A.L(k,!1,k,k,k,k,k,"Switch on",m.as?k:new C.be8(m),B.am,B.a9))
+n.push(A.L(k,!1,k,k,k,k,k,"Disconnect",m.as?k:m.gazt(),B.am,B.c2))
+B.e.u(u,A.a([t,s,r,p,q,B.aB,A.bW(B.ay,n,B.b0,8,8)],v))}else{t=A.aL(A.ax(m.ch,!0,k,k,"https://finance.impacgo.com",k,k,k,i,!1,k,1,!1,k,k),k,340)
+if(a0){s=d.h(a1,h)
+s="Leave blank to keep the saved key (\u2022\u2022\u2022\u2022 "+A.j(s==null?"":s)+")"}else s="ik_\u2026 from Finance > Administration > API Keys"
+s=A.aL(A.ax(m.cx,!0,k,k,s,k,D.bmR,k,"Retail connector key",!1,k,1,!0,k,k),k,340)
+r=d.h(a1,f)
+r=A.aL(A.ax(m.CW,!0,k,k,A.j(r==null?"":r),k,k,k,"Finance tenant (optional)",!1,k,1,!1,k,k),k,340)
+q=A.aL(A.ax(m.cy,!0,k,k,"today",k,k,k,"Post sales from (yyyy-mm-dd)",!1,k,1,!1,k,k),k,340)
+p=m.aAB("Send day journals to Finance")
+o=m.at
+n=A.cde(k,k,m.as?k:new C.be9(m),o)
+o=o?"On":"Off \u2014 days wait"
+o=A.bW(B.ay,A.a([t,s,r,q,A.aL(A.H(A.a([p,A.Y(A.a([n,B.cP,A.e(o,k,k,k,k,k,A.k(k,k,1.45,k,14,B.n).az(13),k,k)],v),B.E,B.o,B.v)],v),B.B,k,B.o,B.v),k,340)],v),B.b0,12,16)
+t=m.as
+s=A.L(k,!1,k,k,k,k,D.V2,e,t?k:m.gac1(),B.am,B.aa)
+s=A.a([s,A.L(k,!1,k,k,k,k,D.bmU,"Save connection",t||J.m(d.h(a1,j),!1)?k:new C.bea(m),B.am,B.a9)],v)
+if(a0)s.push(A.L(k,!1,k,k,k,k,k,"Cancel",m.as?k:new C.beb(m),B.am,B.ak))
+B.e.u(u,A.a([o,B.aB,A.bW(B.ay,s,B.b0,8,8)],v))}d=m.ax
+if(d!=null){t=m.ay
+B.e.u(u,A.a([B.aU,m.H3(d,!t,t)],v))}return new A.eJ(A.H(u,B.ae,k,B.o,B.v),!0,k)},
+auU(d){var x,w,v,u,t,s,r,q,p,o,n,m,l,k,j=null,i="Inter",h=J.V(d),g=y.d.a(h.h(d,"roles"))
+if(g==null)g=B.ab
+x=J.fQ(g,y.B)
+g=A.e("Finance accounts",j,j,j,j,j,A.k(j,j,1.45,j,14,B.n).c2(15,B.a5),j,j)
+w=A.e("The accounts of your Finance each part of the day's journal goes to. A day waits until every account it uses is set.",j,j,j,j,j,A.k($.d?B.D:B.C,j,j,j,13,B.n).az(12.5),j,j)
+v=this.aAA("Accounts are set in Chain > Posting profiles (per item, per item group and company-wide).",!0)
+u=y.u
+v=A.a([g,B.aL,w,B.aB,v,A.e("Open Chain > Posting profiles to change them.",D.bmS,j,j,j,j,A.k($.d?B.D:B.C,j,j,j,13,B.n).az(12.5),j,j),B.aB],u)
+if(h.h(d,"message")!=null)v.push(this.a5y(A.j(h.h(d,"message"))))
+h=A.a([],u)
+for(g=A.A(x),w=new A.bm(x,x.gB(x),g.i("bm<a1.E>")),t=y.q,s=y.m,g=g.i("a1.E");w.m();){r=w.d
+if(r==null)r=g.a(r)
+q=J.V(r)
+p=s.a(q.h(r,"account"))
+o=J.m(q.h(r,"item_wise"),!0)||D.bbk.q(0,A.j(q.h(r,"key")))
+if(p==null)n="\u2014 not set \u2014"
+else{m=J.V(p)
+l=m.h(p,"code")
+l=A.j(l==null?"":l)
+m=m.h(p,"name")
+n=l+" \u2014 "+A.j(m==null?"":m)}m=A.j(q.h(r,"label"))
+l=$.d?B.D:B.C
+m=A.e(m,j,j,j,j,j,new A.z(!0,l,j,i,j,j,13,B.n,j,j,j,j,j,j,j,j,j,j,j,j,j,j,j,j,j,j).c2(12,B.F),j,j)
+k=new A.aK($.d?B.W:B.X,1,B.J,-1)
+l=new A.be(8,8)
+r=A.j(q.h(r,"key"))
+q=$.d?B.w:B.t
+r=A.a([A.e(n,new A.aJ("retailFinanceAccount_"+r,t),j,j,j,j,new A.z(!0,q,j,i,j,j,14,B.n,j,j,j,j,1.45,j,j,j,j,j,j,j,j,j,j,j,j,j).c2(13,B.F),j,j)],u)
+if(o){q=$.d?B.D:B.C
+r.push(A.e("item-wise: see Chain",j,j,j,j,j,new A.z(!0,q,j,i,j,j,13,B.n,j,j,j,j,j,j,j,j,j,j,j,j,j,j,j,j,j,j).az(11.5),j,j))}h.push(new A.c_(340,j,A.H(A.a([new A.X(F.fd,m,j),A.S(j,A.H(r,B.B,j,B.o,B.v),B.y,j,j,new A.Z(j,j,new A.bH(k,k,k,k),new A.dp(l,l,l,l),j,j,B.H),j,j,j,j,B.bv,j,j,1/0)],u),B.B,j,B.o,B.v),j))}v.push(A.bW(B.ay,h,B.b0,12,16))
+return new A.eJ(A.H(v,B.ae,j,B.o,B.v),!0,D.bmQ)},
+aLt(d){var x,w,v,u,t,s,r,q,p,o,n,m,l,k=null,j="sent",i="Inter",h="status",g=J.V(d),f=y.d.a(g.h(d,"items"))
+if(f==null)f=B.ab
+x=J.fQ(f,y.B)
+f=A.aB(A.e("Store-day journals",k,k,k,k,k,A.k(k,k,1.45,k,14,B.n).c2(15,B.a5),k,k),1)
+w=g.h(d,j)
+w=A.j(w==null?0:w)
+v=g.h(d,"pending")
+v=A.j(v==null?0:v)
+u=y.u
+v=A.a([f,A.e(w+" posted \xb7 "+v+" waiting",k,k,k,k,k,A.k($.d?B.D:B.C,k,k,k,13,B.n).az(12.5),k,k),B.aJ],u)
+if(J.m(g.h(d,"connected"),!0))v.push(A.L(k,!1,k,k,k,k,D.bmT,"Post finished days now",this.as?k:this.gaLr(),B.am,B.aa))
+g=A.a([A.Y(v,B.E,B.o,B.v),B.aU],u)
+if(x.gB(x)===0)g.push(A.e("No store-days queued yet. A day is queued once it is over.",k,k,k,k,k,A.k($.d?B.D:B.C,k,k,k,13,B.n).az(12.5),k,k))
+else for(f=A.A(x),w=new A.bm(x,x.gB(x),f.i("bm<a1.E>")),f=f.i("a1.E");w.m();){v=w.d
+if(v==null)v=f.a(v)
+t=$.d?B.W:B.X
+s=J.V(v)
+r=A.j(s.h(v,"date"))
+q=$.d?B.w:B.t
+r=A.e(r,k,k,k,k,k,new A.z(!0,q,k,i,k,k,14,B.n,k,k,k,k,1.45,k,k,k,k,k,k,k,k,k,k,k,k,k).az(13),k,k)
+q=A.j(s.h(v,"store"))
+p=s.h(v,"seq")
+p=J.cnk(p==null?1:p,1)?" (adj. "+A.j(s.h(v,"seq"))+")":""
+o=$.d?B.w:B.t
+q=A.e(q+p,k,k,k,k,k,new A.z(!0,o,k,i,k,k,14,B.n,k,k,k,k,1.45,k,k,k,k,k,k,k,k,k,k,k,k,k).az(13),k,k)
+p=A.aD(s.h(v,"amount"))
+p=p==null?k:B.q.a1(p,2)
+if(p==null)p="0.00"
+o=$.d?B.w:B.t
+p=A.e("\u20b9"+p,k,k,k,k,k,new A.z(!0,o,k,i,k,k,14,B.n,k,k,k,k,1.45,k,k,k,k,k,k,k,k,k,k,k,k,k).az(13),k,k)
+if(J.m(s.h(v,h),j))o="Posted"
+else o=J.m(s.h(v,h),"skipped")?"Nothing to post":"Waiting"
+if(J.m(s.h(v,h),j))n=E.bG
+else n=J.m(s.h(v,h),"skipped")?E.cU:E.c3
+m=s.h(v,"journal")
+m=A.j(m==null?"\u2014":m)
+l=$.d?B.w:B.t
+m=A.e(m,k,k,k,k,k,new A.z(!0,l,k,i,k,k,14,B.n,k,k,k,k,1.45,k,k,k,k,k,k,k,k,k,k,k,k,k).c2(13,B.F),k,k)
+v=s.h(v,"message")
+v=A.j(v==null?"":v)
+s=$.d?B.D:B.C
+g.push(A.S(k,A.Y(A.a([new A.c_(100,k,r,k),new A.c_(120,k,q,k),new A.c_(110,k,p,k),new A.c_(110,k,new A.cT(B.c1,k,k,new H.bk(o,n,k),k),k),new A.c_(130,k,m,k),new A.cY(1,B.b1,A.e(v,k,k,k,k,k,new A.z(!0,s,k,i,k,k,13,B.n,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k).az(12),k,k),k)],u),B.B,B.o,B.v),B.y,k,k,new A.Z(k,k,new A.bH(B.N,B.N,new A.aK(t,1,B.J,-1),B.N),k,k,k,B.H),k,k,k,k,B.lu,k,k,k))}return new A.eJ(A.H(g,B.ae,k,B.o,B.v),!0,k)}}
+C.aAL.prototype={}
+var z=a.updateTypes(["ab<~>()"])
+C.bep.prototype={
+$1(d){return this.a.p9()},
 $S:4}
-C.bsO.prototype={
-$1(d){return d.gaj(d)===this.a},
-$S:15}
-C.bsP.prototype={
-$0(){return this.a.a8e(this.b)},
-$S:0};(function installTearOffs(){var w=a._instance_0u
-var v
-w(v=C.XN.prototype,"gaJm","Hc",0)
-w(v,"gaJp","Hd",0)
-w(v,"gaHh","AQ",0)})();(function inheritance(){var w=a.inherit,v=a.inheritMany
-w(C.yf,A.dH)
-w(C.XN,A.dB)
-v(A.bQ,[C.bsW,C.bsR,C.bsT,C.bsS,C.bsQ,C.bsU,C.bsO])
-v(A.cD,[C.bsV,C.bsM,C.bsN,C.bsK,C.bsL,C.bsI,C.bsJ,C.bsP])})()
-A.bP(b.typeUniverse,JSON.parse('{"yf":{"Q":[],"f":[]},"XN":{"ag":["yf"]}}'))
-var y={a:"A demo/local-only sign-in has nothing to save this to \u2014 sign in with a real account."}
-var x={w:A.G("ln"),r:A.G("r2"),p:A.G("l<an<~>>"),u:A.G("l<f>"),i:A.G("i<bH>"),x:A.G("fC"),y:A.G("c"),l:A.G("c_?"),v:A.G("~")};(function constants(){F.Vv=new G.dF("Business Profile","Name, GSTIN, address and logo shown on every printed receipt",B.aW,null)})()};
-(a=>{a["+uyoJHcrhtoMaNxxxEXZpzcyfqE="]=a.current})($__dart_deferred_initializers__);
+C.bee.prototype={
+$0(){return this.a.z="Sign in with a Retail backend account to connect IMPACGO Finance."},
+$S:0}
+C.bef.prototype={
+$0(){var x,w,v,u,t=this,s=t.a
+s.z=null
+w=s.w=t.b
+s.x=t.c
+s.y=t.d
+v=J.V(w)
+x=J.m(v.h(w,"configured"),!0)
+u=v.h(w,"finance_url")
+if(u==null)u=x?"":"https://finance.impacgo.com"
+s.ch.sb4(0,A.j(u))
+u=v.h(w,"finance_tenant")
+s.CW.sb4(0,A.j(u==null?"":u))
+u=v.h(w,"post_from")
+s.cy.sb4(0,A.j(u==null?"":u))
+s.cx.eC(0,B.e3)
+s.at=!x||J.m(v.h(w,"enabled"),!0)
+if(!x)s.Q=!0},
+$S:0}
+C.beg.prototype={
+$0(){return this.a.z=this.b.a},
+$S:0}
+C.bei.prototype={
+$0(){var x=this.a
+x.as=!0
+x.ax=null},
+$S:0}
+C.bej.prototype={
+$0(){var x=this.a
+x.ay=!1
+x.ax=this.b.a},
+$S:0}
+C.bek.prototype={
+$0(){return this.a.as=!1},
+$S:0}
+C.beo.prototype={
+$0(){var x=0,w=A.t(y.v),v=this,u,t,s
+var $async$$0=A.o(function(d,e){if(d===1)return A.p(e,w)
+for(;;)switch(x){case 0:s=v.a
+s.a.toString
+u=s.gqM()
+x=2
+return A.h(B.S.bu("/finance/connection/test",s.a5A(0),u),$async$$0)
+case 2:t=e
+if(s.c!=null)s.t(new C.ben(s,t))
+return A.q(null,w)}})
+return A.r($async$$0,w)},
+$S:2}
+C.ben.prototype={
+$0(){var x,w=this.a
+w.ay=!0
+x=J.ah(this.b,"message")
+w.ax=A.j(x==null?"Connected.":x)},
+$S:0}
+C.bem.prototype={
+$0(){var x=0,w=A.t(y.v),v,u=this,t,s,r,q,p
+var $async$$0=A.o(function(d,e){if(d===1)return A.p(e,w)
+for(;;)switch(x){case 0:p=u.a
+p.a.toString
+t=p.gqM()
+s=A.kM(p.a5A(0),y.w,y.b)
+r=u.b
+q=r==null
+s.k(0,"enabled",q?p.at:r)
+x=3
+return A.h(B.S.h0(0,"/finance/connection",s,t),$async$$0)
+case 3:t=p.c
+if(t==null){x=1
+break}A.K(t,(q?p.at:r)?"IMPACGO Finance connection saved":"IMPACGO Finance connection switched off",null)
+p.t(new C.bel(p))
+x=4
+return A.h(p.p9(),$async$$0)
+case 4:case 1:return A.q(v,w)}})
+return A.r($async$$0,w)},
+$S:2}
+C.bel.prototype={
+$0(){return this.a.Q=!1},
+$S:0}
+C.bed.prototype={
+$0(){var x=0,w=A.t(y.v),v,u=this,t,s
+var $async$$0=A.o(function(d,e){if(d===1)return A.p(e,w)
+for(;;)switch(x){case 0:s=u.a
+s.a.toString
+x=3
+return A.h(B.S.iS(0,"/finance/connection",s.gqM()),$async$$0)
+case 3:t=s.c
+if(t==null){x=1
+break}A.K(t,"IMPACGO Finance disconnected",null)
+s.t(new C.bec(s))
+x=4
+return A.h(s.p9(),$async$$0)
+case 4:case 1:return A.q(v,w)}})
+return A.r($async$$0,w)},
+$S:2}
+C.bec.prototype={
+$0(){return this.a.Q=!0},
+$S:0}
+C.beh.prototype={
+$0(){var x=0,w=A.t(y.v),v,u=this,t,s,r,q
+var $async$$0=A.o(function(d,e){if(d===1)return A.p(e,w)
+for(;;)switch(x){case 0:q=u.a
+q.a.toString
+x=3
+return A.h(B.S.bu("/finance/post-now",B.df,q.gqM()),$async$$0)
+case 3:t=e
+s=q.c
+if(s==null){x=1
+break}r=J.ah(t,"message")
+A.K(s,A.j(r==null?"Done.":r),null)
+x=4
+return A.h(q.p9(),$async$$0)
+case 4:case 1:return A.q(v,w)}})
+return A.r($async$$0,w)},
+$S:2}
+C.be6.prototype={
+$0(){var x=this.a
+return x.t(new C.be5(x))},
+$S:0}
+C.be5.prototype={
+$0(){return this.a.Q=!0},
+$S:0}
+C.be7.prototype={
+$0(){return this.a.S9(!1)},
+$S:0}
+C.be8.prototype={
+$0(){return this.a.S9(!0)},
+$S:0}
+C.be9.prototype={
+$1(d){var x=this.a
+return x.t(new C.be4(x,d))},
+$S:14}
+C.be4.prototype={
+$0(){return this.a.at=this.b},
+$S:0}
+C.bea.prototype={
+$0(){return this.a.aAC()},
+$S:0}
+C.beb.prototype={
+$0(){var x=this.a
+return x.t(new C.be3(x))},
+$S:0}
+C.be3.prototype={
+$0(){return this.a.Q=!1},
+$S:0};(function installTearOffs(){var x=a._instance_0u
+var w
+x(w=C.WF.prototype,"gac1","aQ5",0)
+x(w,"gazt","azu",0)
+x(w,"gaLr","aLs",0)})();(function inheritance(){var x=a.inherit,w=a.inheritMany
+x(C.xP,A.dq)
+x(C.WF,A.dj)
+w(A.bC,[C.bep,C.be9])
+w(A.cm,[C.bee,C.bef,C.beg,C.bei,C.bej,C.bek,C.beo,C.ben,C.bem,C.bel,C.bed,C.bec,C.beh,C.be6,C.be5,C.be7,C.be8,C.be4,C.bea,C.beb,C.be3])
+x(C.aAL,A.O)})()
+A.bA(b.typeUniverse,JSON.parse('{"xP":{"R":[],"f":[]},"WF":{"af":["xP"]}}'))
+var y={u:A.C("l<f>"),B:A.C("aA<@,@>"),w:A.C("b"),q:A.C("aJ<b>"),b:A.C("@"),l:A.C("bS?"),d:A.C("i<@>?"),m:A.C("aA<@,@>?"),v:A.C("~")};(function constants(){D.X7=new K.dn("IMPACGO Finance","Each finished store-day posts to your company's own Finance",B.aV,null)
+D.bq5=new C.aAL()
+D.b5S={sales:0,sales_returns:1,cogs:2,inventory:3}
+D.bbk=new A.fD(D.b5S,4,A.C("fD<b>"))
+D.bmQ=new A.aJ("retailFinanceAccountsCard",y.q)
+D.bmR=new A.aJ("retailFinanceKey",y.q)
+D.bmS=new A.aJ("retailFinanceOpenChain",y.q)
+D.bmT=new A.aJ("retailFinancePostNow",y.q)
+D.bmU=new A.aJ("retailFinanceSave",y.q)
+D.V2=new A.aJ("retailFinanceTest",y.q)})()};
+(a=>{a["LklYo2/ekODxJGYu0tv0ZwQBBOw="]=a.current})($__dart_deferred_initializers__);
